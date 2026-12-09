@@ -1,2 +1,8 @@
 # Ignore temporary files
 *.tmp
+
+# Ignore a specific folder
+temp/
+
+# Ignore a specific file
+secret.txt
